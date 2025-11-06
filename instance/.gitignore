@@ -10,3 +10,6 @@ node_modules/
 # OS system files
 .DS_Store
 Thumbs.db
+
+chat-instance1.tar
+chat-instance2.tar
