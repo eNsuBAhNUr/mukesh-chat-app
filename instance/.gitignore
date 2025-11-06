@@ -1,0 +1,5 @@
+# Ignore Docker image tar files
+*.tar
+
+# Node modules (optional, but recommended)
+node_modules/
