@@ -1,0 +1,18 @@
+services:
+  instance1:
+    build: ./instance
+    container_name: instance1
+    environment:
+      - INSTANCE_NAME=Instance1
+      - TARGET_INSTANCE=http://instance2:3000
+    ports:
+      - "3001:3000"
+
+  instance2:
+    build: ./instance
+    container_name: instance2
+    environment:
+      - INSTANCE_NAME=Instance2
+      - TARGET_INSTANCE=http://instance1:3000
+    ports:
+      - "3002:3000"
