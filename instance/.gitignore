@@ -1,5 +1,12 @@
 # Ignore Docker image tar files
 *.tar
 
-# Node modules (optional, but recommended)
+# Node modules
 node_modules/
+
+# Log files
+*.log
+
+# OS system files
+.DS_Store
+Thumbs.db
